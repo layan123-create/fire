@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "892813368367",
+    "project_id": "layan-76dd4",
+    "storage_bucket": "layan-76dd4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892813368367:android:17bd4586691ff732e73ada",
+        "android_client_info": {
+          "package_name": "com.example.layan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW2MJJwnPyWbwTp2qTqxNdqOemSsW2WoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
