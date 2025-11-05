@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity3">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="190dp"
+        android:text="New Client"
+        android:textSize="45sp"/>
+
+    <EditText
+        android:id="@+id/nm"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="35dp"
+        android:hint="Name"
+        android:textSize="25sp"/>
+    <EditText
+        android:id="@+id/ad"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="35dp"
+        android:hint="Address"
+        android:textSize="25sp"/>
+    <EditText
+        android:id="@+id/ph"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="35dp"
+        android:hint="Phone"
+        android:textSize="25sp"/>
+    <EditText
+        android:id="@+id/ageCl"
+        android:layout_width="230dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="35dp"
+        android:hint="Age"
+        android:textSize="25sp"/>
+    <Button
+        android:id="@+id/adbt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="35dp"
+        android:text="Add"
+        android:textSize="25sp"/>
+</LinearLayout>
